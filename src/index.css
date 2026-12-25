@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #09090b;
+  --bg-panel: #111216;
+  --bg-card: #16181f;
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --ink-primary: #f4f4f5;
+  --ink-secondary: #a1a1aa;
+  --accent-violet: #8b5cf6;
+  --accent-gold: #f59e0b;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+.studio-grid-bg {
+  background-color: var(--bg-canvas);
+  background-image:
+    radial-gradient(circle at 16% 0%, rgba(139, 92, 246, 0.11), transparent 45%),
+    radial-gradient(circle at 86% 8%, rgba(245, 158, 11, 0.08), transparent 40%),
+    radial-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 22px 22px;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.16) #09090b;
+}
+
+input[type='range'] {
+  accent-color: #8b5cf6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
